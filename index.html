@@ -67,14 +67,15 @@
     <section id="about" class="bg-black text-white py-20 px-6">
       <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-center text-center md:text-left gap-10 px-4">
         <!-- Initials placeholder (swap for a real photo any time by dropping an <img> back in here) -->
-        <div class="flex-shrink-0 w-64 h-64 rounded-xl shadow-lg flex items-center justify-center" id="about-img" style="background-color:#111; border:2px solid #1DCD9F;">
-          <span style="font-family:'Special Gothic Expanded One', sans-serif; font-size:64px; color:#1DCD9F;">SB</span>
-        </div>
+
+<div class="flex-shrink-0 w-64 h-64 rounded-xl overflow-hidden shadow-lg" id="about-img" style="border:2px solid #FFFFFF;">
+  <img src="./assets/photo.jpg" alt="Siddhant Bhirud" class="w-full h-full object-cover" />
+</div>
 
         <div class="max-w-2xl" id="about-text">
           <h2 class="text-3xl md:text-4xl font-semibold leading-snug mb-4">
             I'm <span class="text-[#1DCD9F] font-bold">Siddhant Bhirud</span>, a
-            Data Science student building real-time systems and computer vision projects.
+            Data Science student with an fervent interest in AI/ML systems.
           </h2>
 
           <p class="text-gray-300 text-lg leading-relaxed mb-6">
@@ -184,6 +185,19 @@
         <div class="relative">
           <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-[#1DCD9F]"></div>
 
+          <!-- Education -->
+          <div class="relative mb-16 md:mb-24 md:flex justify-start">
+            <div class="hidden md:block absolute w-4 h-4 bg-[#1DCD9F] rounded-full left-1/2 transform -translate-x-1/2 top-4 z-10"></div>
+            <div class="md:w-1/2 md:pr-10">
+              <div class="bg-[#111] p-6 rounded-2xl border border-[#1DCD9F] shadow-lg journey-card">
+                <h3 class="text-xl font-semibold text-[#1DCD9F]">B.S. Data Science, Minor in Electrical Engineering</h3>
+                <span class="text-sm text-gray-400">University of Michigan, Ann Arbor · Expected May 2028</span>
+                <p class="mt-2 text-gray-300">Coursework: Machine Learning in Python, Data Science Algorithms, Statistical Computing (R/SQL), Data Structures and Algorithms, Logic Design, Linear Algebra.</p>
+              </div>
+            </div>
+            <div class="md:w-1/2"></div>
+          </div>
+
           <!-- MaizeBus -->
           <div class="relative mb-16 md:mb-24 md:flex justify-end">
             <div class="hidden md:block absolute w-4 h-4 bg-[#1DCD9F] rounded-full left-1/2 transform -translate-x-1/2 top-4 z-10"></div>
@@ -208,19 +222,6 @@
               </div>
             </div>
             <div class="md:w-1/2"></div>
-          </div>
-
-          <!-- Education -->
-          <div class="relative mb-16 md:mb-24 md:flex justify-end">
-            <div class="hidden md:block absolute w-4 h-4 bg-[#1DCD9F] rounded-full left-1/2 transform -translate-x-1/2 top-4 z-10"></div>
-            <div class="md:w-1/2"></div>
-            <div class="md:w-1/2 md:pl-10">
-              <div class="bg-[#111] p-6 rounded-2xl border border-[#1DCD9F] shadow-lg journey-card">
-                <h3 class="text-xl font-semibold text-[#1DCD9F]">B.S. Data Science, Minor in Electrical Engineering</h3>
-                <span class="text-sm text-gray-400">University of Michigan, Ann Arbor · Expected May 2028</span>
-                <p class="mt-2 text-gray-300">Coursework: Machine Learning in Python, Data Science Algorithms, Statistical Computing (R/SQL), Data Structures and Algorithms, Logic Design, Linear Algebra.</p>
-              </div>
-            </div>
           </div>
         </div>
       </div>

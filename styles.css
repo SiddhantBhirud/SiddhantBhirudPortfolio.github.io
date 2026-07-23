@@ -383,7 +383,7 @@ ul { list-style: none; }
   to { opacity: 1; transform: translateY(0); }
 }
 .contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus {
-  outline: none; border-color: #1DCD9F; box-shadow: 0 0 0 3px rgba(29, 205, 159, 0.1);
+  outline: none; border-color: #22c55e; box-shadow: 0 0 0 3px rgba(29, 205, 159, 0.1);
   transition: all 0.3s ease;
 }
 .contact-form input.border-red-500, .contact-form textarea.border-red-500 {
